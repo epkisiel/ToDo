@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ToDo.MainPage">
+
+    <VerticalStackLayout Padding="30" Spacing="20" 
+
+      VerticalOptions="Center">
+
+
+
+        <Label Text="{Binding TaskCountText}" 
+
+    FontSize="32" 
+
+    HorizontalOptions="Center"/>
+
+        <Label Text="{Binding IsCompletedText}" 
+
+FontSize="32" 
+
+HorizontalOptions="Center"/>
+
+
+        <Button Text="Zmień stan zadania" 
+
+    Command="{Binding ToggleCompletedCommand}" 
+
+    FontSize="18"/>
+
+
+        <Button Text="Dodaj zadanie" 
+
+    Command="{Binding AddTaskCommand}" 
+
+    FontSize="18"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
